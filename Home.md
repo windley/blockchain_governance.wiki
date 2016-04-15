@@ -1,2 +1,2 @@
 
-* Initial Questions
+* [[Initial Questions]]
