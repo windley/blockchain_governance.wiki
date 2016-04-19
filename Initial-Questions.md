@@ -5,7 +5,7 @@
 
 * Are all nodes the same
   * Do we want to distinguish between node types (e.g. validator, registrar)
-* New nodes added algorithmicly
+* New nodes added algorithmically
   * If different node types, there could be different algorithms
   * who supplies input data
   * who can be validator 
